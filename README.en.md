@@ -24,6 +24,8 @@ Regional details: the skills take the federal state from `praxis.md` (otherwise 
 
 Skills only run when you call them explicitly (in Claude Code via `/command`, in other tools via their skill invocation or e.g. "Use the skill arztbrief").
 
+**What do you keep correcting?** Give Claude [this single prompt in German](PRUEFHILFE.md) to review accessible past conversations, count recurring corrections and suggest improvements to the five skills. No chat export is needed.
+
 ## Setup
 
 **Claude Desktop (automatic updates):** Customize → Plugins → Personal → "+" → Add marketplace from GitHub, paste `ChristophWeigert/ki-psychotherapie-praxis`, click Sync, then install **psychotherapie-praxis**. Updates arrive automatically. Claude Code: `/plugin marketplace add https://github.com/ChristophWeigert/ki-psychotherapie-praxis.git`, then `/plugin install psychotherapie-praxis@ki-psychotherapie-praxis`.
