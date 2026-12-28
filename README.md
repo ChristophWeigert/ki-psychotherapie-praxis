@@ -24,6 +24,8 @@ Regionale Angaben: Die Skills übernehmen das Bundesland aus `praxis.md` (sonst 
 
 Die Skills starten nur, wenn du sie ausdrücklich aufrufst (in Claude Code per `/befehl`, in anderen Werkzeugen über deren Skill-Aufruf oder z.B. „Nutze den Skill arztbrief“).
 
+**Was musst du immer wieder korrigieren?** Mit [einem Auftrag an Claude](PRUEFHILFE.md) lässt du die zugänglichen früheren Chats automatisch auswerten. Claude sucht nach wiederkehrenden Korrekturen und schlägt konkrete Änderungen an den fünf Skills vor. Kein Chat-Export nötig.
+
 ## Einrichtung in Claude Desktop – mit automatischen Updates
 
 1. In Claude Desktop **Anpassen → Plugins → Persönlich → „+“ → Marktplatz von GitHub hinzufügen** öffnen.
